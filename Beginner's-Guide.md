@@ -31,7 +31,7 @@ To run the engine and develop with it, you need at least the following things:
  * A way to upload files to your web server. This can be a program capable of FTP, SFTP or SSH.
  * A modern web browser.
 
-If you do not have a web server and are not sure how to get one, read the [[web servers page|web_servers]] before continuing.
+If you do not have a web server and are not sure how to get one, read the [[web servers page|Web-Servers]] before continuing.
 
 ## Setting up the engine
 
